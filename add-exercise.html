@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>เพิ่มแบบฝึกหัด</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="top-nav">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">Testing Techniques Lab</a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="author-header">
+    <div class="container author-info">
+      <strong>ผู้จัดทำ รศ.ดร.กฤดาภัทร สีหารี</strong>
+      <span>ภาควิชาวิทยาการคอมพิวเตอร์และสารสนเทศ</span>
+      <span>จัดทำเมื่อ 1 สิงหาคม 2569</span>
+    </div>
+  </header>
+
+  <main class="container lesson-page">
+    <section class="lesson-header">
+      <span class="badge">Admin</span>
+      <h1>เพิ่มแบบฝึกหัด</h1>
+      <p>เพิ่มโจทย์ลงฐานข้อมูล MongoDB แล้วระบบจะนำไปสุ่มแสดงครั้งละ 5 ข้อในแต่ละบทเรียน</p>
+    </section>
+
+    <section class="content-card">
+      <form id="passwordForm" class="admin-form">
+        <label>
+          รหัสผ่าน
+          <input class="answer-input" type="password" id="adminPassword" required autofocus />
+        </label>
+        <button class="button" type="submit">ตรวจสอบรหัสผ่าน</button>
+        <div class="feedback" id="passwordFeedback"></div>
+      </form>
+
+      <form id="exerciseForm" class="admin-form locked-form">
+        <input type="hidden" name="password" id="verifiedPassword" />
+
+        <fieldset id="exerciseFields" disabled>
+          <label>
+            ประเภทเทคนิค
+            <select class="answer-input" name="technique" required>
+              <option value="ep">EP</option>
+              <option value="bva2">BVA-2</option>
+              <option value="bva3">BVA-3</option>
+              <option value="decision-table">Decision Table</option>
+              <option value="0-switch">0-switch</option>
+              <option value="1-switch">1-switch</option>
+              <option value="combinatorial">Combinatorial</option>
+              <option value="1-wise">1-wise</option>
+              <option value="2-wise">2-wise</option>
+            </select>
+          </label>
+
+          <label>
+            รูปแบบคำถาม
+            <select class="answer-input" name="type" id="questionType" required>
+              <option value="radio">ตัวเลือก</option>
+              <option value="set">กรอกชุดตัวเลข</option>
+            </select>
+          </label>
+
+          <label>
+            คำถาม
+            <textarea class="answer-input" name="question" rows="4" required></textarea>
+          </label>
+
+          <label id="optionsField">
+            ตัวเลือก
+            <textarea class="answer-input" name="options" rows="5" placeholder="ใส่ตัวเลือกบรรทัดละ 1 ตัวเลือก"></textarea>
+            <small>คำตอบของคำถามแบบตัวเลือกให้ใส่เลขลำดับ เริ่มจาก 0 เช่น ตัวเลือกแรกคือ 0</small>
+          </label>
+
+          <label>
+            คำตอบ
+            <input class="answer-input" type="text" name="answer" required placeholder="เช่น 0 หรือ 17,18,60,61" />
+          </label>
+
+          <label id="placeholderField">
+            ตัวอย่าง placeholder สำหรับช่องตอบ
+            <input class="answer-input" type="text" name="placeholder" placeholder="เช่น 17, 18, 60, 61" />
+          </label>
+
+          <label>
+            คำอธิบายหลังตรวจคำตอบ
+            <textarea class="answer-input" name="explanation" rows="3"></textarea>
+          </label>
+
+          <button class="button" type="submit">บันทึกแบบฝึกหัด</button>
+        </fieldset>
+        <div class="feedback" id="formFeedback"></div>
+      </form>
+    </section>
+  </main>
+
+  <footer>Testing Techniques Lab</footer>
+  <script src="admin.js"></script>
+</body>
+</html>

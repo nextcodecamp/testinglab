@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Testing Techniques Lab</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <span class="badge">Software Testing Learning App</span>
+      <h1>เรียนรู้เทคนิคการออกแบบกรณีทดสอบ</h1>
+      <p>เรียนทีละเทคนิค ทดลองทำโจทย์ และตรวจคำตอบได้ทันที</p>
+      <div class="author-info">
+        <strong>ผู้จัดทำ รศ.ดร.กฤดาภัทร สีหารี</strong>
+        <span>ภาควิชาวิทยาการคอมพิวเตอร์และสารสนเทศ</span>
+        <span>คณะวิทยาศาสตร์ประยุกต์ มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าพระนครเหนือ</span>
+        <span>จัดทำเมื่อ 1 สิงหาคม 2569</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="overview">
+      <h2>เลือกบทเรียน</h2>
+      <div class="card-grid">
+        <article class="card">
+          <div class="icon">EP</div>
+          <h3>Equivalence Partitioning</h3>
+          <p>แบ่งข้อมูลออกเป็นกลุ่มและเลือกค่าตัวแทน</p>
+          <a class="button" href="ep.html">เริ่มเรียน EP</a>
+        </article>
+
+        <article class="card">
+          <div class="icon">2</div>
+          <h3>BVA-2</h3>
+          <p>ทดสอบสองค่ารอบขอบเขต</p>
+          <a class="button" href="bva2.html">เริ่มเรียน BVA-2</a>
+        </article>
+
+        <article class="card">
+          <div class="icon">3</div>
+          <h3>BVA-3</h3>
+          <p>ทดสอบสามค่ารอบขอบเขต</p>
+          <a class="button" href="bva3.html">เริ่มเรียน BVA-3</a>
+        </article>
+
+        <article class="card">
+          <div class="icon">DT</div>
+          <h3>Decision Table</h3>
+          <p>ออกแบบกรณีทดสอบจากเงื่อนไขและผลลัพธ์</p>
+          <a class="button" href="technique.html?technique=decision-table">เริ่มเรียน Decision Table</a>
+        </article>
+
+        <article class="card">
+          <div class="icon">0</div>
+          <h3>0-switch</h3>
+          <p>ทดสอบการเปลี่ยนสถานะโดยไม่ผ่าน transition</p>
+          <a class="button" href="technique.html?technique=0-switch">เริ่มเรียน 0-switch</a>
+        </article>
+
+        <article class="card">
+          <div class="icon">1</div>
+          <h3>1-switch</h3>
+          <p>ทดสอบการเปลี่ยนสถานะผ่าน transition หนึ่งครั้ง</p>
+          <a class="button" href="technique.html?technique=1-switch">เริ่มเรียน 1-switch</a>
+        </article>
+
+        <article class="card">
+          <div class="icon">C</div>
+          <h3>Combinatorial</h3>
+          <p>ออกแบบชุดทดสอบจากการผสมค่าหลายปัจจัย</p>
+          <a class="button" href="technique.html?technique=combinatorial">เริ่มเรียน Combinatorial</a>
+        </article>
+
+        <article class="card">
+          <div class="icon">1W</div>
+          <h3>1-wise</h3>
+          <p>ครอบคลุมค่าของแต่ละปัจจัยอย่างน้อยหนึ่งครั้ง</p>
+          <a class="button" href="technique.html?technique=1-wise">เริ่มเรียน 1-wise</a>
+        </article>
+
+        <article class="card">
+          <div class="icon">2W</div>
+          <h3>2-wise</h3>
+          <p>ครอบคลุมคู่ค่าระหว่างสองปัจจัย</p>
+          <a class="button" href="technique.html?technique=2-wise">เริ่มเรียน 2-wise</a>
+        </article>
+
+        <article class="card admin-card">
+          <div class="icon admin-icon" aria-hidden="true">
+            <span class="lock-shape"></span>
+          </div>
+          <h3>เฉพาะ Admin</h3>
+          <p>เพิ่มแบบฝึกหัดใหม่ลงฐานข้อมูล</p>
+          <a class="button" href="add-exercise.html">เพิ่มข้อ</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="score-panel">
+      <h2>คะแนนรวม</h2>
+      <div class="score-grid">
+        <div><strong id="epScore">0/5</strong><span>Equivalence Partitioning</span></div>
+        <div><strong id="bva2Score">0/5</strong><span>BVA-2</span></div>
+        <div><strong id="bva3Score">0/5</strong><span>BVA-3</span></div>
+        <div><strong id="decision-tableScore">0/5</strong><span>Decision Table</span></div>
+        <div><strong id="0-switchScore">0/5</strong><span>0-switch</span></div>
+        <div><strong id="1-switchScore">0/5</strong><span>1-switch</span></div>
+        <div><strong id="combinatorialScore">0/5</strong><span>Combinatorial</span></div>
+        <div><strong id="1-wiseScore">0/5</strong><span>1-wise</span></div>
+        <div><strong id="2-wiseScore">0/5</strong><span>2-wise</span></div>
+      </div>
+      <button class="button secondary" id="resetScore">ล้างคะแนนทั้งหมด</button>
+    </section>
+  </main>
+
+  <footer>Testing Techniques Lab</footer>
+  <script src="app.js"></script>
+</body>
+</html>

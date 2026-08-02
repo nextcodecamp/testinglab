@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Boundary Value Analysis แบบ 3 ค่า</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-technique="bva3">
+  <nav class="top-nav">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">Testing Techniques Lab</a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="author-header">
+    <div class="container author-info">
+      <strong>ผู้จัดทำ รศ.ดร.กฤดาภัทร สีหารี</strong>
+      <span>ภาควิชาวิทยาการคอมพิวเตอร์และสารสนเทศ</span>
+      <span>จัดทำเมื่อ 1 สิงหาคม 2569</span>
+    </div>
+  </header>
+
+  <main class="container lesson-page">
+    <section class="lesson-header">
+      <span class="badge">BVA-3</span>
+      <h1>Boundary Value Analysis แบบ 3 ค่า</h1>
+      <p>เทคนิคเลือกค่าก่อนขอบเขต ค่าที่ขอบเขต และค่าหลังขอบเขต เพื่อทดสอบบริเวณ Boundary อย่างละเอียดขึ้น</p>
+    </section>
+
+    <section class="content-card">
+      <h2>แนวคิดสำคัญ</h2>
+      
+      <p>BVA-3 ใช้ <strong>3 ค่าต่อหนึ่งขอบเขต</strong> โดยตรวจทั้งสองด้านและค่าที่อยู่ตรง Boundary</p>
+      <ul>
+        <li>ขอบเขตล่าง: minimum - 1, minimum, minimum + 1</li>
+        <li>ขอบเขตบน: maximum - 1, maximum, maximum + 1</li>
+        <li>ละเอียดกว่า BVA-2 เพราะตรวจค่าด้านในของช่วงเพิ่มขึ้น</li>
+      </ul>
+    
+    </section>
+
+    <section class="content-card">
+      <h2>ตัวอย่าง</h2>
+      
+      <div class="example-box">
+        <p><strong>เงื่อนไข:</strong> ระบบรับอายุ 18–60 ปี</p>
+        <table>
+          <tr><th>Boundary</th><th>ค่าทดสอบ</th></tr>
+          <tr><td>ขอบเขตล่าง 18</td><td>17, 18, 19</td></tr>
+          <tr><td>ขอบเขตบน 60</td><td>59, 60, 61</td></tr>
+        </table>
+        <p><strong>ชุดทดสอบ:</strong> 17, 18, 19, 59, 60, 61</p>
+      </div>
+    
+    </section>
+
+    <section class="exercise-section">
+      <div class="section-title">
+        <div>
+          <h2>แบบฝึกหัด</h2>
+          <p>ทำให้ครบ 5 ข้อ แล้วระบบจะสรุปคะแนนให้</p>
+        </div>
+        <div class="lesson-score">คะแนน: <strong id="lessonScore">0/5</strong></div>
+      </div>
+      
+      <article class="exercise-card" data-question="1" data-type="set" data-answer="17,18,19,59,60,61">
+        <h3>ข้อ 1</h3>
+        <p>ระบบรับอายุ 18–60 ปี จงระบุค่าทดสอบตาม BVA-3</p>
+        <input class="answer-input" type="text" placeholder="เช่น 17, 18, 60, 61" />
+        <small>คั่นแต่ละค่าด้วยเครื่องหมายจุลภาค</small>
+        <button class="button check-answer">ตรวจคำตอบ</button>
+        <div class="feedback" data-explanation="ขอบเขตล่างใช้ 17, 18, 19 และขอบเขตบนใช้ 59, 60, 61"></div>
+      </article>
+    
+      <article class="exercise-card" data-question="2" data-type="set" data-answer="-1,0,1,99,100,101">
+        <h3>ข้อ 2</h3>
+        <p>ระบบรับคะแนน 0–100 คะแนน จงระบุค่าทดสอบตาม BVA-3</p>
+        <input class="answer-input" type="text" placeholder="เช่น 17, 18, 60, 61" />
+        <small>คั่นแต่ละค่าด้วยเครื่องหมายจุลภาค</small>
+        <button class="button check-answer">ตรวจคำตอบ</button>
+        <div class="feedback" data-explanation="แต่ละขอบเขตใช้ค่าก่อนขอบเขต ค่าที่ขอบเขต และค่าหลังขอบเขต"></div>
+      </article>
+    
+      <article class="exercise-card" data-question="3" data-type="set" data-answer="4,5,6,29,30,31">
+        <h3>ข้อ 3</h3>
+        <p>ระบบรับจำนวนสินค้า 5–30 ชิ้น จงระบุค่าทดสอบตาม BVA-3</p>
+        <input class="answer-input" type="text" placeholder="เช่น 17, 18, 60, 61" />
+        <small>คั่นแต่ละค่าด้วยเครื่องหมายจุลภาค</small>
+        <button class="button check-answer">ตรวจคำตอบ</button>
+        <div class="feedback" data-explanation="ขอบเขตล่าง 5 ใช้ 4, 5, 6 และขอบเขตบน 30 ใช้ 29, 30, 31"></div>
+      </article>
+
+      <article class="exercise-card" data-question="4" data-type="set" data-answer="499,500,501,4999,5000,5001">
+        <h3>ข้อ 4</h3>
+        <p>ระบบรับราคาสินค้าตั้งแต่ 500-5000 บาท จงระบุค่าทดสอบตาม BVA-3</p>
+        <input class="answer-input" type="text" placeholder="เช่น 499, 500, 501, 4999, 5000, 5001" />
+        <small>คั่นแต่ละค่าด้วยเครื่องหมายจุลภาค</small>
+        <button class="button check-answer">ตรวจคำตอบ</button>
+        <div class="feedback" data-explanation="BVA-3 ใช้ 3 ค่ารอบแต่ละขอบเขต คือ 499, 500, 501 รอบขอบเขตล่าง และ 4999, 5000, 5001 รอบขอบเขตบน"></div>
+      </article>
+
+      <article class="exercise-card" data-question="5" data-type="set" data-answer="6,7,8,29,30,31">
+        <h3>ข้อ 5</h3>
+        <p>ระบบจองห้องพักได้ตั้งแต่ 7-30 วัน จงระบุค่าทดสอบตาม BVA-3</p>
+        <input class="answer-input" type="text" placeholder="เช่น 6, 7, 8, 29, 30, 31" />
+        <small>คั่นแต่ละค่าด้วยเครื่องหมายจุลภาค</small>
+        <button class="button check-answer">ตรวจคำตอบ</button>
+        <div class="feedback" data-explanation="ขอบเขตล่าง 7 ใช้ 6, 7, 8 และขอบเขตบน 30 ใช้ 29, 30, 31"></div>
+      </article>
+    
+    </section>
+
+    <div class="page-actions">
+      <a class="button secondary" href="index.html">กลับหน้าหลัก</a>
+      <button class="button danger" id="resetLesson">เริ่มทำใหม่</button>
+    </div>
+  </main>
+
+  <footer>Testing Techniques Lab</footer>
+  <script src="app.js"></script>
+</body>
+</html>

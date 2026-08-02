@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Testing Technique</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="top-nav">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">Testing Techniques Lab</a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="author-header">
+    <div class="container author-info">
+      <strong>ผู้จัดทำ รศ.ดร.กฤดาภัทร สีหารี</strong>
+      <span>ภาควิชาวิทยาการคอมพิวเตอร์และสารสนเทศ</span>
+      <span>จัดทำเมื่อ 1 สิงหาคม 2569</span>
+    </div>
+  </header>
+
+  <main class="container lesson-page">
+    <section class="lesson-header">
+      <span class="badge" id="techniqueBadge">Technique</span>
+      <h1 id="techniqueTitle">Testing Technique</h1>
+      <p id="techniqueDescription">ระบบจะสุ่มแบบฝึกหัดจากฐานข้อมูล MongoDB มาแสดงครั้งละ 5 ข้อ</p>
+      <div class="header-actions">
+        <a class="button secondary" href="index.html">Home</a>
+      </div>
+    </section>
+
+    <section class="content-card" id="lessonContent"></section>
+
+    <section class="exercise-section">
+      <div class="section-title">
+        <div>
+          <h2>แบบฝึกหัด</h2>
+          <p>ทำให้ครบ 5 ข้อ แล้วระบบจะสรุปคะแนนให้</p>
+        </div>
+        <div class="lesson-score">คะแนน: <strong id="lessonScore">0/5</strong></div>
+      </div>
+    </section>
+
+    <div class="page-actions">
+      <a class="button secondary" href="index.html">กลับหน้าหลัก</a>
+      <button class="button danger" id="resetLesson">เริ่มทำใหม่</button>
+    </div>
+  </main>
+
+  <footer>Testing Techniques Lab</footer>
+  <script src="app.js"></script>
+</body>
+</html>
